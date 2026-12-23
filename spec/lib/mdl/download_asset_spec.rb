@@ -77,22 +77,22 @@ describe MDL::DownloadAsset do
         expect(assets.size).to eq(5)
 
         part1, part2, part3, part4, transcript = assets
-        expect(part1.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_or91f5dp/flavorId/1_uivmmxof/format/url/protocol/http/a.mp4')
+        expect(part1.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_or91f5dp/flavorId/1_uivmmxof/format/url/protocol/https/a.mp4')
         expect(part1.download.label).to eq('Video Part 1')
         expect(part1.label).to eq('Video Part 1')
         expect(part1.thumbnail).to eq(MDL::Thumbnail::DEFAULT_VIDEO_URL)
 
-        expect(part2.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_nfct7x5c/flavorId/1_uivmmxof/format/url/protocol/http/a.mp4')
+        expect(part2.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_nfct7x5c/flavorId/1_uivmmxof/format/url/protocol/https/a.mp4')
         expect(part2.download.label).to eq('Video Part 2')
         expect(part2.label).to eq('Video Part 2')
         expect(part2.thumbnail).to eq(MDL::Thumbnail::DEFAULT_VIDEO_URL)
 
-        expect(part3.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_0wmrqvpc/flavorId/1_uivmmxof/format/url/protocol/http/a.mp4')
+        expect(part3.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_0wmrqvpc/flavorId/1_uivmmxof/format/url/protocol/https/a.mp4')
         expect(part3.download.label).to eq('Video Part 3')
         expect(part3.label).to eq('Video Part 3')
         expect(part3.thumbnail).to eq(MDL::Thumbnail::DEFAULT_VIDEO_URL)
 
-        expect(part4.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_ivkawv6u/flavorId/1_uivmmxof/format/url/protocol/http/a.mp4')
+        expect(part4.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_ivkawv6u/flavorId/1_uivmmxof/format/url/protocol/https/a.mp4')
         expect(part4.download.label).to eq('Video Part 4')
         expect(part4.label).to eq('Video Part 4')
         expect(part4.thumbnail).to eq(MDL::Thumbnail::DEFAULT_VIDEO_URL)
@@ -113,7 +113,7 @@ describe MDL::DownloadAsset do
 
         video, transcript = assets
 
-        expect(video.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_fisppzr2/flavorId/1_uivmmxof/format/url/protocol/http/a.mp4')
+        expect(video.download.src).to eq('https://cdnapisec.kaltura.com/p/1369852/sp/136985200/playManifest/entryId/1_fisppzr2/flavorId/1_uivmmxof/format/url/protocol/https/a.mp4')
         expect(video.download.label).to eq('Video')
         expect(video.label).to eq('Video')
         expect(video.thumbnail).to eq(MDL::Thumbnail::DEFAULT_VIDEO_URL)
