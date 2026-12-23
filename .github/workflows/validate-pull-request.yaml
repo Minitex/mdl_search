@@ -48,8 +48,14 @@ jobs:
       - name: Setup DB
         run: bin/rails db:schema:load
       - name: Setup Chrome
+        id: chrome
         uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: '157.0.8103.78'
+          install-chromedriver: true
       - name: Run Backend Tests
+        env:
+          CHROME_BIN: ${{ steps.chrome.outputs.chrome-path }}
         run: bundle exec rspec --tag ~skip_ci
       - name: Upload Capybara Saved Pages
         uses: actions/upload-artifact@v4
